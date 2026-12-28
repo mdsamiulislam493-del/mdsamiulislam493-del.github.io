@@ -1,0 +1,31 @@
+# Md. Samiul Islam
+
+> Md. Samiul Islam is a UI/UX designer and digital marketer in Dhaka, Bangladesh. He is an Executive at ReCom Consulting Ltd., where he designs websites, brand graphics and AI-assisted videos. He has an MBA in Marketing from Southeast University.
+
+## Case studies
+
+- [Agrani Smart Banking](https://mdsamiulislam493-del.github.io/work/agrani-smart-banking.html): A self-initiated redesign of the mobile app of one of Bangladesh's largest state-owned banks. The old app hid the balance behind an extra tap. Concept project. Not affiliated with or endorsed by Agrani Bank PLC. Research used only the public app.
+- [KEEL](https://mdsamiulislam493-del.github.io/work/keel-ai-agent-dashboard.html): KEEL is a SaaS platform concept for teams that run AI agents. It shows what each run did, what it cost and who owns the problem when something breaks. Concept project. KEEL is not a real company and the data on screen is illustrative.
+- [Cove Checkout](https://mdsamiulislam493-del.github.io/work/cove-checkout-ux.html): People leave a checkout when they stop believing the number on the screen. This mobile concept makes the first total the final total. Concept project with no live traffic, so there is no conversion result to claim.
+- [Making compliance watchable](https://mdsamiulislam493-del.github.io/work/compliance-ai-motion-design.html): Five short videos for ReCom Consulting Ltd., a back-office consultancy in Dhaka. I wrote the scripts, planned the scenes and edited AI-assisted motion. Client work for ReCom Consulting Ltd. Payroll figures shown are demo data and the characters are fictional.
+- [QuotaSync](https://mdsamiulislam493-del.github.io/work/quotasync-crm-dashboard.html): QuotaSync brings leads, quotations, invoices and payments into one dashboard for startups. 
+
+## Questions
+
+### What kind of design work does he do?
+He designs mobile apps, SaaS dashboards, websites, logos, social media campaigns and short motion videos. His case studies include a banking app redesign, an AI agent dashboard, a checkout flow and a sales CRM.
+
+### What is the difference between SEO, AEO and GEO?
+SEO helps a page get found in search results. AEO, or answer engine optimization, shapes content so it can answer a question directly. GEO, or generative engine optimization, helps AI assistants understand and cite it. All three depend on accurate, useful and well-structured content.
+
+### Which tools does he use?
+Figma, Illustrator, Photoshop and Canva for design, AI tools for motion work, and Rank Math for on-page SEO.
+
+### How can I hire Md. Samiul Islam?
+Send a message on LinkedIn or Upwork. Say what you are making, who it is for and when you need it.
+
+## Profiles
+
+- LinkedIn: https://www.linkedin.com/in/mdsamiulislam493/
+- Behance: https://www.behance.net/mdsamiulislam493
+- Upwork: https://www.upwork.com/freelancers/~01d05f3cbfc33d7c98
